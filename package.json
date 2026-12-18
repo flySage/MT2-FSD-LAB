@@ -1,0 +1,10 @@
+{
+  "name": "mt2-labexam",
+  "version": "1.0.0",
+  "description": "Campus Canteen Ordering Application - MT2 Lab Examination Set B",
+  "type": "module",
+  "main": "expressApp.js",
+  "scripts": { "start": "node expressApp.js", "dev": "node --watch expressApp.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^4.21.2" }
+}

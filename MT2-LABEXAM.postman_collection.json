@@ -1,0 +1,95 @@
+{
+  "info": {
+    "name": "MT2-LABEXAM - Campus Canteen API",
+    "description": "Part A requests for the MT2 Lab Examination Set B Express API.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "GET - All dishes",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:5000/dishes"
+      }
+    },
+    {
+      "name": "GET - Snacks category",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:5000/dishes?category=Snacks"
+      }
+    },
+    {
+      "name": "GET - Dish by ID",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:5000/dishes/1"
+      }
+    },
+    {
+      "name": "POST - Add dish",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"id\": 4,\n  \"name\": \"Poha\",\n  \"cuisine\": \"Indian\",\n  \"category\": \"Breakfast\",\n  \"price\": 40,\n  \"quantityAvailable\": 18\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": "http://localhost:5000/dishes"
+      }
+    },
+    {
+      "name": "PUT - Update dish 1",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"price\": 100,\n  \"quantityAvailable\": 15\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": "http://localhost:5000/dishes/1"
+      }
+    },
+    {
+      "name": "DELETE - Remove dish 1",
+      "request": {
+        "method": "DELETE",
+        "url": "http://localhost:5000/dishes/1"
+      }
+    },
+    {
+      "name": "GET - Missing dish (404 test)",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:5000/dishes/999"
+      }
+    },
+    {
+      "name": "GET - Unknown route (404 test)",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:5000/unknown"
+      }
+    }
+  ]
+}

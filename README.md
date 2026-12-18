@@ -1,1 +1,1 @@
-# MT2-FSD-LAB
+# MT2-LABEXAM
